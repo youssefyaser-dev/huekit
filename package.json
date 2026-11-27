@@ -1,0 +1,1 @@
+{ "name": "huekit", "version": "1.0.0", "description": "Colour toolkit: hex, HSL and OKLCH conversion, WCAG contrast checks with an automatic fix, harmonies and perceptual lightness ramps.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8807" }, "license": "MIT" }

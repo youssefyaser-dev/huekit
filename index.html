@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Huekit</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo"><i id="dot"></i>Huekit</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><section class="hero" id="hero"><div class="pick"><input id="hex" value="#3a7bd5" spellcheck="false" aria-label="Hex colour"><input id="pk" type="color" value="#3a7bd5" aria-label="Colour picker"></div><div id="vals" class="vals"></div></section>
+<section class="card"><h2>Ramp</h2><div id="ramp" class="ramp"></div></section>
+<section class="card"><h2>Harmony</h2><div class="tabs" id="tabs"></div><div id="harm" class="ramp"></div></section>
+<section class="card"><h2>Contrast</h2><div class="cc"><label>Text<input id="fg" type="color" value="#9aa0a6"></label><label>Background<input id="bg" type="color" value="#ffffff"></label><button id="fix">Fix text colour</button></div><div id="sample" class="sample">The quick brown fox jumps over the lazy dog</div><div id="ratio" class="ratio"></div></section></main>
+<script type="module" src="app.js"></script></body></html>
